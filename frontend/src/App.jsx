@@ -50,14 +50,12 @@ export default function App() {
     loadProducts();
   }, [loadProducts]);
 
-  const visibleProducts = useMemo(() => {
-    const list =
-      activeCategory === "All"
-        ? products
-        : products.filter((p) => p.category === activeCategory);
-
-    return list.slice(0, 8);
-  }, [products, activeCategory]);
+  
+const visibleProducts = useMemo(() => {
+  return activeCategory === "All"
+    ? products
+    : products.filter((p) => p.category === activeCategory);
+}, [products, activeCategory]);
 
   function announce(type, text) {
     setNotice({ type, text });
