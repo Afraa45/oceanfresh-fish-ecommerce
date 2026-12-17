@@ -2,6 +2,13 @@
 
 A responsive seafood storefront with a customer homepage and product CRUD administration.
 
+
+## Live Demo
+https://oceanfresh-fish-ecommerce.vercel.app
+
+## GitHub Repository
+https://github.com/Afraa45/oceanfresh-fish-ecommerce
+
 ## Stack
 - React + Vite
 - Node.js + Express
@@ -26,6 +33,28 @@ For MongoDB Atlas:
 - Allow your IP address in Network Access.
 - Copy the MongoDB connection string.
 - Add the connection string to `backend/.env` as `MONGODB_URI`.
+
+
+## Environment Variables
+
+### Backend (`backend/.env`)
+
+Create a `.env` file inside the backend folder:
+
+PORT=5000
+MONGODB_URI=your_mongodb_connection_string
+NODE_ENV=development
+
+### Frontend (`frontend/.env`)
+
+Create a `.env` file inside the frontend folder:
+
+VITE_API_URL=http://localhost:5000/api
+
+Replace the MongoDB connection string with your own credentials.
+
+Never upload `.env` files or expose database passwords on GitHub.
+
 
 **Important:** Never upload your `.env` file or expose your MongoDB password on GitHub.
 
