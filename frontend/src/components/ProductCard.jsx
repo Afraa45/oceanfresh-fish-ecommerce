@@ -1,5 +1,5 @@
 import React from "react";
-import { ArrowUpRight } from "lucide-react";
+
 
 export default function ProductCard({ product }) {
   const available = product.stockQuantity > 0;
@@ -17,7 +17,7 @@ export default function ProductCard({ product }) {
         <strong>₹{Number(product.price).toLocaleString("en-IN")}<small> / kg</small></strong>
         <span className="stock-count">{available ? `${product.stockQuantity} available` : "Currently unavailable"}</span>
       </div>
-      <a className="card-arrow" href="#manage" aria-label="Manage products"><ArrowUpRight size={17}/></a>
+      
     </div>
   </article>;
 }
